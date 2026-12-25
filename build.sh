@@ -9,3 +9,4 @@ for book in books/*/; do
   cp site/book.css "$book"
   mdbook build "$book" --dest-dir "$PWD/dist/$slug"
 done
+python3 add_home_link.py

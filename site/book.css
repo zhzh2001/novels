@@ -3,3 +3,4 @@
 .content main p, .content main li { line-height: 1.95; }
 .content main h1, .content main h2 { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
 .content main blockquote code { white-space: pre-wrap; word-break: break-word; }
+.site-home { line-height: var(--menu-bar-height); padding: 0 8px; font-size: 1.5rem; white-space: nowrap; text-decoration: none; }
