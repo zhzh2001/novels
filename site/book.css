@@ -1,0 +1,4 @@
+:root { --content-max-width: 42rem; }
+.content main { font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif; font-size: 1.8rem; line-height: 1.95; }
+.content main h1, .content main h2 { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+.content main blockquote code { white-space: pre-wrap; word-break: break-word; }

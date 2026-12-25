@@ -1,0 +1,16 @@
+[book]
+title = "代祷者"
+authors = ["zhzh2001"]
+language = "zh-CN"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = true
+additional-css = ["book.css"]
+
+[output.html.search]
+enable = false
+
+[output.html.print]
+enable = true
