@@ -32,6 +32,9 @@ for block in re.split(r"(?m)^(?=### |\*\*第.+部[:：])", text)[1:]:
     name = head[4:].strip()
     body = re.sub(r"(?m)^####", "##", body).strip()
     body = re.sub(r"(\n+---)+\s*$", "", body)
+    # Markdown ignores ** beside Chinese punctuation, so write the tags directly.
+    body = re.sub(r"\*\*(?=\S)([^*\n]+?)\*\*", r"<strong>\1</strong>", body)
+    body = re.sub(r"(?<!\*)\*(?=[^\s*])([^*\n]+?)\*(?!\*)", r"<em>\1</em>", body)
     if "创作说明" in name:
         name, file = "创作说明（含剧透）", "afterword.md"
         summary.append(f"\n---\n\n[{name}]({file})")
