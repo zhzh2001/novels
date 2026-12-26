@@ -3,10 +3,10 @@
 set -eu
 cd "$(dirname "$0")"
 mkdir -p dist
-cp site/index.html dist/
+cp site/index.html site/reader.js dist/
 for book in books/*/; do
   slug=$(basename "$book")
   cp site/book.css "$book"
   mdbook build "$book" --dest-dir "$PWD/dist/$slug"
 done
-python3 add_home_link.py
+python3 add_reader_ui.py
